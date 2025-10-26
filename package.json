@@ -1,5 +1,5 @@
 {
-  "name": "layerprompt-framework",
+  "name": "scanai-framework",
   "version": "1.0.0",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -11,10 +11,10 @@
     "blockchain",
     "dex"
   ],
-  "author": "LayerPrompt AI",
+  "author": "Scan AI",
   "license": "MIT",
   "type": "module",
-  "description": "LayerPrompt AI Node.js SDK",
+  "description": "Scan AI Node.js SDK",
   "devDependencies": {
     "@types/node-fetch": "^2.6.12",
     "ts-node": "^10.9.2",

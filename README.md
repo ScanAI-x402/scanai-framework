@@ -1,4 +1,4 @@
-# LAYERPROMPT FRAMEWORK
+# SCANAI FRAMEWORK
 
 This project provides utilities for fetching and interacting with market data on Ethereum, DexScreener APIs, and Uniswap V3. It supports querying market cap, top holders, trending tokens, and executing transactions.
 
